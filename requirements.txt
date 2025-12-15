@@ -1,0 +1,9 @@
+flask
+transformers
+torch
+sentence-transformers
+huggingface-hub
+gunicorn
+# For a vector database, choose one and uncomment:
+# faiss-cpu
+# chromadb
